@@ -1,0 +1,691 @@
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing seller login query | email=sandy@gmail.com
+Seller login successful | sellerId=1
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. Logout
+Starting product creation for sellerId=1
+--- AVAILABLE CATEGORIES ---
+Fetching all categories
+Total categories fetched = 2
+ID:1 | Clothing
+ID:2 | Shirts
+Enter Category ID:
+Enter Product Name:
+Enter Description:
+Enter Price:
+Enter MRP:
+Enter Stock Quantity:
+Enter Low Stock Threshold:
+Attempting to save product | sellerId=1, categoryId=2, name=coats
+Attempting to insert product | sellerId=1, categoryId=2, name=coats
+Product inserted successfully | productId=10, sellerId=1, productName=coats
+Adding inventory | productId=10, qty=9, threshold=2
+Inventory added | productId=10
+Product added successfully | productId=10, productName=coats, stock=9
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=6
+ID:5 | Tops | Category: Shirts | Price: Rs.500.0 | MRP: Rs.700.0 | Stock: 0
+ID:6 | jeans | Category: Clothing | Price: Rs.400.0 | MRP: Rs.700.0 | Stock: 0
+ID:7 | Shirts | Category: Clothing | Price: Rs.1000.0 | MRP: Rs.1999.0 | Stock: 0
+ID:8 | pants | Category: Shirts | Price: Rs.799.0 | MRP: Rs.999.0 | Stock: 0
+ID:9 | hoodie | Category: Shirts | Price: Rs.699.0 | MRP: Rs.999.0 | Stock: 8
+ID:10 | coats | Category: Shirts | Price: Rs.2000.0 | MRP: Rs.3999.0 | Stock: 9
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. Logout
+--- ADD/UPDATE INVENTORY ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=6
+Fetching inventory for productId=5
+ID:5 | Tops | Current Stock: 0
+Fetching inventory for productId=6
+ID:6 | jeans | Current Stock: 0
+Fetching inventory for productId=7
+ID:7 | Shirts | Current Stock: 0
+Fetching inventory for productId=8
+ID:8 | pants | Current Stock: 0
+Fetching inventory for productId=9
+ID:9 | hoodie | Current Stock: 8
+Fetching inventory for productId=10
+ID:10 | coats | Current Stock: 9
+Enter Product ID:
+Fetching inventory for productId=5
+Enter Stock Quantity:
+Enter Low Stock Threshold:
+Adding inventory | productId=5, qty=40, threshold=3
+Inventory added | productId=5
+Inventory updated successfully!
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=6
+ID:5 | Tops | Category: Shirts | Price: Rs.500.0 | MRP: Rs.700.0 | Stock: 40
+ID:6 | jeans | Category: Clothing | Price: Rs.400.0 | MRP: Rs.700.0 | Stock: 0
+ID:7 | Shirts | Category: Clothing | Price: Rs.1000.0 | MRP: Rs.1999.0 | Stock: 0
+ID:8 | pants | Category: Shirts | Price: Rs.799.0 | MRP: Rs.999.0 | Stock: 0
+ID:9 | hoodie | Category: Shirts | Price: Rs.699.0 | MRP: Rs.999.0 | Stock: 8
+ID:10 | coats | Category: Shirts | Price: Rs.2000.0 | MRP: Rs.3999.0 | Stock: 9
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. Logout
+--- LOW STOCK ALERT ---
+Fetching low stock items for sellerId=1
+Low stock items for sellerId=1 | count=0
+No low stock items.
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. Logout
+--- ORDERS FOR YOUR PRODUCTS ---
+Fetching orders for sellerId=1
+Orders fetched for sellerId=1 | count=5
+Order #5 | Buyer: 1 | Status: PLACED | Total: Rs.5494.0 | Date: 2026-01-26T23:43:51
+Order #4 | Buyer: 1 | Status: PLACED | Total: Rs.1300.0 | Date: 2026-01-26T18:17:43
+Order #3 | Buyer: 1 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T16:46:29
+Order #2 | Buyer: 1 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T16:45:14
+Order #1 | Buyer: 1 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T15:33:21
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. Logout
+Seller logged out.
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing buyer login query | email=jahnavi@gmail.com
+Buyer login successful
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+--- ALL PRODUCTS ---
+Fetching all active products
+Total active products fetched = 6
+ID:5 | Tops | Category: Shirts | Price: Rs.500.0 | Stock: 40
+ID:6 | jeans | Category: Clothing | Price: Rs.400.0 | Stock: 0
+ID:7 | Shirts | Category: Clothing | Price: Rs.1000.0 | Stock: 0
+ID:8 | pants | Category: Shirts | Price: Rs.799.0 | Stock: 0
+ID:9 | hoodie | Category: Shirts | Price: Rs.699.0 | Stock: 8
+ID:10 | coats | Category: Shirts | Price: Rs.2000.0 | Stock: 9
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+--- CATEGORIES ---
+Fetching all categories
+Total categories fetched = 2
+ID:1 | Clothing
+ID:2 | Shirts
+Enter Category ID:
+Fetching products by categoryId=2
+Products fetched for categoryId=2 | count=4
+--- PRODUCTS IN CATEGORY ---
+ID:5 | Tops | Price: Rs.500.0 | Stock: 40
+ID:8 | pants | Price: Rs.799.0 | Stock: 0
+ID:9 | hoodie | Price: Rs.699.0 | Stock: 8
+ID:10 | coats | Price: Rs.2000.0 | Stock: 9
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+Enter Product ID:
+Fetching product by productId=10
+Product found | productId=10, name=coats
+--- PRODUCT DETAILS ---
+Name: coats
+Category: Shirts
+Description: Reception
+Price: Rs.2000.0
+MRP: Rs.3999.0
+Stock Available: 9
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+Available Products:
+Service: Fetching all active products
+Fetching all active products
+Total active products fetched = 6
+5 | Tops | ₹500.0
+6 | jeans | ₹400.0
+7 | Shirts | ₹1000.0
+8 | pants | ₹799.0
+9 | hoodie | ₹699.0
+10 | coats | ₹2000.0
+Enter Product ID:
+Enter Quantity:
+Service: Fetching product by id=10
+Fetching product by productId=10
+Product found | productId=10, name=coats
+DAO: getOrCreateCart | buyerId=1
+Product added to cart successfully!
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+DAO: getOrCreateCart | buyerId=1
+------ YOUR CART ------
+jeans | Qty:1 | ₹800.0
+Tops | Qty:1 | ₹500.0
+hoodie | Qty:6 | ₹4194.0
+coats | Qty:2 | ₹4000.0
+DAO: getOrCreateCart | buyerId=1
+Cart Total = ₹9494.0
+DAO: getOrCreateCart | buyerId=1
+Place order for Rs.9494.0? (1=Yes, 0=No):
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+Enter Order ID:
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing buyer login query | email=jahnavi@gmail.com
+Buyer login successful
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+DAO: getOrCreateCart | buyerId=1
+------ YOUR CART ------
+jeans | Qty:1 | ₹800.0
+Tops | Qty:1 | ₹500.0
+hoodie | Qty:6 | ₹4194.0
+coats | Qty:2 | ₹4000.0
+DAO: getOrCreateCart | buyerId=1
+Cart Total = ₹9494.0
+DAO: getOrCreateCart | buyerId=1
+Place order for Rs.9494.0? (1=Yes, 0=No):
+Placing order | buyerId=1, sellerId=1, totalAmount=9494.0
+Attempting to create order | buyerId=1, sellerId=1, total=9494.0
+Order created successfully | orderId=6, buyerId=1
+Order placed successfully | orderId=6
+Sending notification to buyerId=1 | message='Order placed successfully!'
+Attempting to notify buyer | buyerId=1, type=INFO, message=Order placed successfully!
+Notification inserted successfully | buyerId=1, sellerId=null, type=INFO
+Notification sent successfully to buyerId=1
+Sending notification to sellerId=1 | message='New order received!'
+Attempting to notify seller | sellerId=1, type=INFO, message=New order received!
+Notification inserted successfully | buyerId=null, sellerId=1, type=INFO
+Notification sent successfully to sellerId=1
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+Enter Order ID:
+Enter Amount:
+Initiating payment | orderId=6, amount=9494.0
+Generated transaction reference: 4556421d-2ac6-4b31-81d8-161b4b09e8ad
+Attempting to save payment | orderId=6, amount=9494.0, method=UPI, ref=4556421d-2ac6-4b31-81d8-161b4b09e8ad
+Payment saved successfully | orderId=6, ref=4556421d-2ac6-4b31-81d8-161b4b09e8ad
+Payment successful | orderId=6, ref=4556421d-2ac6-4b31-81d8-161b4b09e8ad
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+--- YOUR ORDER HISTORY ---
+Fetching orders for buyerId=1
+Orders fetched for buyerId=1 | count=6
+Order #6 | Status: PLACED | Total: Rs.9494.0 | Date: 2026-01-27T07:53:37
+Order #5 | Status: PLACED | Total: Rs.5494.0 | Date: 2026-01-26T23:43:51
+Order #4 | Status: PLACED | Total: Rs.1300.0 | Date: 2026-01-26T18:17:43
+Order #3 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T16:46:29
+Order #2 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T16:45:14
+Order #1 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T15:33:21
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+DAO: getOrCreateCart | buyerId=999999
+DAO: Error in getOrCreateCart | buyerId=999999
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`revshop`.`cart`, CONSTRAINT `cart_ibfk_1` FOREIGN KEY (`buyer_id`) REFERENCES `buyer` (`buyer_id`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at org.example.dao.CartDao.getOrCreateCart(CartDao.java:42)
+	at org.example.service.CartService.calculateTotal(CartService.java:26)
+	at org.example.service.CartServiceTest.testCalculateTotal_emptyCart(CartServiceTest.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:237)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:58)
+Attempting to notify buyer | buyerId=1, type=INFO, message=Test message
+Notification inserted successfully | buyerId=1, sellerId=null, type=INFO
+Attempting to notify seller | sellerId=1, type=INFO, message=Test message
+Notification inserted successfully | buyerId=null, sellerId=1, type=INFO
+Attempting to update stock | productId=1, quantityToReduce=10
+Stock update affected 0 rows | productId=1
+Attempting to create order | buyerId=1, sellerId=1, total=100.0
+Order created successfully | orderId=7, buyerId=1
+Attempting to update stock | productId=1, quantityToReduce=10
+Stock update affected 0 rows | productId=1
+DAO: getOrCreateCart | buyerId=999999
+DAO: Error in getOrCreateCart | buyerId=999999
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`revshop`.`cart`, CONSTRAINT `cart_ibfk_1` FOREIGN KEY (`buyer_id`) REFERENCES `buyer` (`buyer_id`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at org.example.dao.CartDao.getOrCreateCart(CartDao.java:42)
+	at org.example.service.CartService.calculateTotal(CartService.java:26)
+	at org.example.service.CartServiceTest.testCalculateTotal_emptyCart(CartServiceTest.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:237)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:58)
+Attempting to save payment | orderId=1, amount=100.0, method=UPI, ref=b5324b06-c371-441e-87ea-2df7e64dd926
+Payment saved successfully | orderId=1, ref=b5324b06-c371-441e-87ea-2df7e64dd926
+Service: Fetching all active products
+Fetching all active products
+Total active products fetched = 6
+DAO: Registering seller | email=seller1769491833680@test.com
+DAO: getOrCreateCart | buyerId=999999
+DAO: Error in getOrCreateCart | buyerId=999999
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`revshop`.`cart`, CONSTRAINT `cart_ibfk_1` FOREIGN KEY (`buyer_id`) REFERENCES `buyer` (`buyer_id`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at org.example.dao.CartDao.getOrCreateCart(CartDao.java:42)
+	at org.example.service.CartService.calculateTotal(CartService.java:26)
+	at org.example.service.CartServiceTest.testCalculateTotal_nonExistentBuyer_returnsZero(CartServiceTest.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:237)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:58)
+Attempting to update stock | productId=999999, quantityToReduce=10
+Stock update affected 0 rows | productId=999999
+DAO: getOrCreateCart | buyerId=999999
+DAO: Buyer does not exist | buyerId=999999
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+Enter Phone:
+Buyer registered successfully
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing buyer login query | email=test@gmail.com
+Invalid buyer credentials
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing buyer login query | email=test@gmail.com
+Buyer login successful
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Logout
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Thank you for using RevShop!
+Service: Fetching all active products
+Service: Adding product | sellerId=1, name=Test Product
+Service: Fetching all active products
+Service: Adding product | sellerId=1, name=Test Product
+Service: Fetching product by id=999
+Service: Fetching product by id=1

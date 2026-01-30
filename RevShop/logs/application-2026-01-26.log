@@ -1,0 +1,953 @@
+15:19:15:543 [main] INFO  org.example.Main - ====== REVSHOP APPLICATION ======
+15:19:15:547 [main] INFO  org.example.Main - 1. Buyer Register
+15:19:15:547 [main] INFO  org.example.Main - 2. Buyer Login
+15:19:15:547 [main] INFO  org.example.Main - 3. Seller Register
+15:19:15:547 [main] INFO  org.example.Main - 4. Seller Login
+15:19:15:547 [main] INFO  org.example.Main - 5. Exit
+15:19:37:015 [main] INFO  org.example.Main - Seller login selected
+15:19:51:810 [main] INFO  org.example.dao.SellerDao - Attempting seller login | email=sandy@gmail.com
+15:19:52:675 [main] INFO  org.example.dao.SellerDao - Seller login successful | sellerId=1
+15:19:52:684 [main] INFO  org.example.Main - --- SELLER DASHBOARD ---
+15:19:52:684 [main] INFO  org.example.Main - 1. Add Product
+15:19:52:684 [main] INFO  org.example.Main - 2. Logout
+15:19:57:262 [main] INFO  org.example.Main - Seller 1 adding product
+15:19:57:263 [main] INFO  org.example.controller.ProductController - Starting product creation for sellerId=1
+15:19:57:287 [main] INFO  org.example.controller.ProductController - Enter Category ID:
+15:20:19:995 [main] INFO  org.example.controller.ProductController - Enter Product Name:
+15:20:34:001 [main] INFO  org.example.controller.ProductController - Enter Description:
+15:20:43:605 [main] INFO  org.example.controller.ProductController - Enter Price:
+15:20:52:987 [main] INFO  org.example.controller.ProductController - Enter MRP:
+15:20:55:543 [main] INFO  org.example.controller.ProductController - Attempting to save product | sellerId=1, categoryId=1, name=jeans
+15:20:55:544 [main] INFO  org.example.dao.ProductDao - Attempting to insert product | sellerId=1, categoryId=1, name=jeans
+15:20:55:647 [main] INFO  org.example.dao.ProductDao - Product inserted successfully | sellerId=1, productName=jeans
+15:20:55:649 [main] INFO  org.example.controller.ProductController - Product added successfully | sellerId=1, productName=jeans
+15:20:55:649 [main] INFO  org.example.Main - --- SELLER DASHBOARD ---
+15:20:55:649 [main] INFO  org.example.Main - 1. Add Product
+15:20:55:649 [main] INFO  org.example.Main - 2. Logout
+15:25:05:019 [main] INFO  org.example.Main - Seller 1 adding product
+15:25:05:019 [main] INFO  org.example.controller.ProductController - Starting product creation for sellerId=1
+15:25:05:019 [main] INFO  org.example.controller.ProductController - Enter Category ID:
+15:25:17:169 [main] INFO  org.example.controller.ProductController - Enter Product Name:
+15:25:23:354 [main] INFO  org.example.controller.ProductController - Enter Description:
+15:25:33:817 [main] INFO  org.example.controller.ProductController - Enter Price:
+15:25:39:083 [main] INFO  org.example.controller.ProductController - Enter MRP:
+15:25:41:809 [main] INFO  org.example.controller.ProductController - Attempting to save product | sellerId=1, categoryId=2, name=Tops
+15:25:41:810 [main] INFO  org.example.dao.ProductDao - Attempting to insert product | sellerId=1, categoryId=2, name=Tops
+15:25:41:851 [main] INFO  org.example.dao.ProductDao - Product inserted successfully | sellerId=1, productName=Tops
+15:25:41:852 [main] INFO  org.example.controller.ProductController - Product added successfully | sellerId=1, productName=Tops
+15:25:41:853 [main] INFO  org.example.Main - --- SELLER DASHBOARD ---
+15:25:41:853 [main] INFO  org.example.Main - 1. Add Product
+15:25:41:853 [main] INFO  org.example.Main - 2. Logout
+15:25:52:982 [main] INFO  org.example.Main - Seller 1 logged out
+15:25:52:982 [main] INFO  org.example.Main - ====== REVSHOP APPLICATION ======
+15:25:52:982 [main] INFO  org.example.Main - 1. Buyer Register
+15:25:52:982 [main] INFO  org.example.Main - 2. Buyer Login
+15:25:52:982 [main] INFO  org.example.Main - 3. Seller Register
+15:25:52:982 [main] INFO  org.example.Main - 4. Seller Login
+15:25:52:983 [main] INFO  org.example.Main - 5. Exit
+15:26:01:036 [main] INFO  org.example.Main - Buyer login selected
+15:26:01:036 [main] INFO  org.example.controller.BuyerController - Enter Email:
+15:26:15:205 [main] INFO  org.example.controller.BuyerController - Enter Password Hash:
+15:26:29:434 [main] INFO  org.example.dao.BuyerDao - Attempting buyer login for email=janu@gmail.com
+15:26:29:491 [main] WARN  org.example.dao.BuyerDao - Buyer login failed – invalid credentials (email=janu@gmail.com)
+15:26:29:493 [main] WARN  org.example.controller.BuyerController - Invalid buyer credentials for email=janu@gmail.com
+15:26:29:493 [main] INFO  org.example.Main - ====== REVSHOP APPLICATION ======
+15:26:29:493 [main] INFO  org.example.Main - 1. Buyer Register
+15:26:29:493 [main] INFO  org.example.Main - 2. Buyer Login
+15:26:29:493 [main] INFO  org.example.Main - 3. Seller Register
+15:26:29:493 [main] INFO  org.example.Main - 4. Seller Login
+15:26:29:493 [main] INFO  org.example.Main - 5. Exit
+15:26:46:547 [main] INFO  org.example.Main - Seller login selected
+15:27:07:458 [main] INFO  org.example.dao.SellerDao - Attempting seller login | email=jahnavi@gmail.com
+15:27:07:492 [main] WARN  org.example.dao.SellerDao - Seller login failed – invalid credentials | email=jahnavi@gmail.com
+15:27:07:493 [main] INFO  org.example.Main - ====== REVSHOP APPLICATION ======
+15:27:07:493 [main] INFO  org.example.Main - 1. Buyer Register
+15:27:07:493 [main] INFO  org.example.Main - 2. Buyer Login
+15:27:07:493 [main] INFO  org.example.Main - 3. Seller Register
+15:27:07:493 [main] INFO  org.example.Main - 4. Seller Login
+15:27:07:493 [main] INFO  org.example.Main - 5. Exit
+15:27:44:031 [main] INFO  org.example.Main - Buyer login selected
+15:27:44:031 [main] INFO  org.example.controller.BuyerController - Enter Email:
+15:27:55:010 [main] INFO  org.example.controller.BuyerController - Enter Password Hash:
+15:28:01:207 [main] INFO  org.example.dao.BuyerDao - Attempting buyer login for email=jahnavi@gmail.com
+15:28:01:258 [main] INFO  org.example.dao.BuyerDao - Buyer login successful (buyerId=1)
+15:28:01:259 [main] INFO  org.example.controller.BuyerController - Buyer login successful (buyerId=1)
+15:28:01:259 [main] INFO  org.example.Main - --- BUYER DASHBOARD ---
+15:28:01:259 [main] INFO  org.example.Main - 1. Add to Cart
+15:28:01:259 [main] INFO  org.example.Main - 2. Place Order
+15:28:01:259 [main] INFO  org.example.Main - 3. Make Payment
+15:28:01:259 [main] INFO  org.example.Main - 4. Add Review
+15:28:01:259 [main] INFO  org.example.Main - 5. Logout
+15:28:08:714 [main] INFO  org.example.Main - Buyer 1 adding item to cart
+15:28:08:714 [main] INFO  org.example.controller.CartController - Fetching or creating cart for buyerId=1
+15:28:08:714 [main] INFO  org.example.dao.CartDao - Fetching cart for buyerId=1
+15:28:08:764 [main] INFO  org.example.dao.CartDao - Existing cart found | cartId=1, buyerId=1
+15:28:08:766 [main] INFO  org.example.controller.CartController - Enter Product ID:
+15:28:18:513 [main] INFO  org.example.controller.CartController - Enter Quantity:
+15:28:21:898 [main] INFO  org.example.controller.CartController - Enter Unit Price:
+15:28:30:873 [main] INFO  org.example.dao.CartItemDao - Attempting to add item to cart | cartId=1, productId=1, qty=2, price=500.0
+15:28:30:955 [main] ERROR org.example.dao.CartItemDao - Error while adding cart item | cartId=1, productId=1
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`revshop`.`cart_item`, CONSTRAINT `cart_item_ibfk_2` FOREIGN KEY (`product_id`) REFERENCES `product` (`product_id`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at org.example.dao.CartItemDao.addItem(CartItemDao.java:35)
+	at org.example.controller.CartController.addToCart(CartController.java:34)
+	at org.example.Main.buyerMenu(Main.java:103)
+	at org.example.Main.main(Main.java:51)
+15:28:30:956 [main] ERROR org.example.controller.CartController - Failed to add product to cart (buyerId=1, productId=1)
+15:28:30:956 [main] INFO  org.example.Main - --- BUYER DASHBOARD ---
+15:28:30:956 [main] INFO  org.example.Main - 1. Add to Cart
+15:28:30:956 [main] INFO  org.example.Main - 2. Place Order
+15:28:30:956 [main] INFO  org.example.Main - 3. Make Payment
+15:28:30:956 [main] INFO  org.example.Main - 4. Add Review
+15:28:30:956 [main] INFO  org.example.Main - 5. Logout
+====== REVSHOP APPLICATION ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Buyer login selected
+Enter Email:
+Enter Password Hash:
+Attempting buyer login for email=jahnavi@gmail.com
+Buyer login successful (buyerId=1)
+Buyer login successful (buyerId=1)
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Buyer 1 adding item to cart
+Fetching or creating cart for buyerId=1
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Enter Product ID:
+Enter Quantity:
+Enter Unit Price:
+Attempting to add item to cart | cartId=1, productId=4, qty=1, price=800.0
+Cart item added successfully | cartId=1, productId=4
+Product added to cart successfully (buyerId=1, productId=4, quantity=1)
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Placing order | buyerId=1, sellerId=1, totalAmount=800.0
+Attempting to create order | buyerId=1, sellerId=1, total=800.0
+Order created successfully | orderId=1, buyerId=1
+Order placed successfully | orderId=1
+Order placed successfully. OrderId=1
+Sending notification to buyerId=1 | message='Order placed successfully!'
+Attempting to notify buyer | buyerId=1, type=INFO, message=Order placed successfully!
+Notification inserted successfully | buyerId=1, sellerId=null, type=INFO
+Notification sent successfully to buyerId=1
+Sending notification to sellerId=1 | message='New order received!'
+Attempting to notify seller | sellerId=1, type=INFO, message=New order received!
+Notification inserted successfully | buyerId=null, sellerId=1, type=INFO
+Notification sent successfully to sellerId=1
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Processing payment for OrderId=1
+Initiating payment | orderId=1, amount=800.0
+Generated transaction reference: 0111621b-31ca-4432-9f67-6a6df5e242ea
+Attempting to save payment | orderId=1, amount=800.0, method=UPI, ref=0111621b-31ca-4432-9f67-6a6df5e242ea
+Error while saving payment | orderId=1, amount=800.0, method=UPI
+java.sql.SQLSyntaxErrorException: Table 'revshop.payment' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at org.example.dao.PaymentDao.savePayment(PaymentDao.java:36)
+	at org.example.controller.PaymentController.makePayment(PaymentController.java:24)
+	at org.example.Main.buyerMenu(Main.java:135)
+	at org.example.Main.main(Main.java:51)
+Payment failed | orderId=1, ref=0111621b-31ca-4432-9f67-6a6df5e242ea
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+====== REVSHOP APPLICATION ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Attempting seller login | email=sandy@gmail.com
+Seller login successful | sellerId=1
+--- SELLER DASHBOARD ---
+1. Add Product
+2. Logout
+Starting product creation for sellerId=1
+Enter Category ID:
+Enter Product Name:
+Enter Description:
+Enter Price:
+Enter MRP:
+Attempting to save product | sellerId=1, categoryId=1, name=jeans
+Attempting to insert product | sellerId=1, categoryId=1, name=jeans
+Product inserted successfully | sellerId=1, productName=jeans
+Product added successfully | sellerId=1, productName=jeans
+--- SELLER DASHBOARD ---
+1. Add Product
+2. Logout
+Seller 1 logged out
+====== REVSHOP APPLICATION ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password Hash:
+Attempting buyer login for email=jahnavi@gmail.com
+Buyer login successful (buyerId=1)
+Buyer login successful (buyerId=1)
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Available Products:
+Service: Fetching all active products
+Fetching all active products
+Total active products fetched = 3
+4 | jeans | ₹800.0
+5 | Tops | ₹500.0
+6 | jeans | ₹400.0
+Enter Product ID:
+Enter Quantity:
+Service: Fetching product by id=4
+Fetching product by productId=4
+Product found | productId=4, name=jeans
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Attempting to add item to cart | cartId=1, productId=4, qty=1, price=800.0
+Error while adding cart item | cartId=1, productId=4
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '1-4' for key 'cart_item.cart_id'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at org.example.dao.CartItemDao.addItem(CartItemDao.java:35)
+	at org.example.service.CartService.addToCart(CartService.java:21)
+	at org.example.controller.CartController.addToCart(CartController.java:46)
+	at org.example.Main.buyerMenu(Main.java:106)
+	at org.example.Main.main(Main.java:51)
+Product added to cart successfully!
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+------ YOUR CART ------
+jeans | Qty:1 | ₹800.0
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Cart Total = ₹800.0
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Placing order for total ₹800.0
+Placing order | buyerId=1, sellerId=1, totalAmount=800.0
+Attempting to create order | buyerId=1, sellerId=1, total=800.0
+Order created successfully | orderId=2, buyerId=1
+Order placed successfully | orderId=2
+Sending notification to buyerId=1 | message='Order placed successfully!'
+Attempting to notify buyer | buyerId=1, type=INFO, message=Order placed successfully!
+Notification inserted successfully | buyerId=1, sellerId=null, type=INFO
+Notification sent successfully to buyerId=1
+Sending notification to sellerId=1 | message='New order received!'
+Attempting to notify seller | sellerId=1, type=INFO, message=New order received!
+Notification inserted successfully | buyerId=null, sellerId=1, type=INFO
+Notification sent successfully to sellerId=1
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+------ YOUR CART ------
+jeans | Qty:1 | ₹800.0
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Cart Total = ₹800.0
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Placing order for total ₹800.0
+Placing order | buyerId=1, sellerId=1, totalAmount=800.0
+Attempting to create order | buyerId=1, sellerId=1, total=800.0
+Order created successfully | orderId=3, buyerId=1
+Order placed successfully | orderId=3
+Sending notification to buyerId=1 | message='Order placed successfully!'
+Attempting to notify buyer | buyerId=1, type=INFO, message=Order placed successfully!
+Notification inserted successfully | buyerId=1, sellerId=null, type=INFO
+Notification sent successfully to buyerId=1
+Sending notification to sellerId=1 | message='New order received!'
+Attempting to notify seller | sellerId=1, type=INFO, message=New order received!
+Notification inserted successfully | buyerId=null, sellerId=1, type=INFO
+Notification sent successfully to sellerId=1
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Enter Order ID:
+Enter Amount:
+Initiating payment | orderId=3, amount=800.0
+Generated transaction reference: 70325deb-5095-4a89-a571-c1b7471b757c
+Attempting to save payment | orderId=3, amount=800.0, method=UPI, ref=70325deb-5095-4a89-a571-c1b7471b757c
+Payment saved successfully | orderId=3, ref=70325deb-5095-4a89-a571-c1b7471b757c
+Payment successful | orderId=3, ref=70325deb-5095-4a89-a571-c1b7471b757c
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+====== REVSHOP APPLICATION ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password Hash:
+Attempting buyer login for email=jahnavi@gmail.com
+Buyer login successful (buyerId=1)
+Buyer login successful (buyerId=1)
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Available Products:
+Service: Fetching all active products
+Fetching all active products
+Total active products fetched = 3
+4 | jeans | ₹800.0
+5 | Tops | ₹500.0
+6 | jeans | ₹400.0
+Enter Product ID:
+Enter Quantity:
+Service: Fetching product by id=5
+Fetching product by productId=5
+Product found | productId=5, name=Tops
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Product added to cart successfully!
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+------ YOUR CART ------
+jeans | Qty:1 | ₹800.0
+Tops | Qty:1 | ₹500.0
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Cart Total = ₹1300.0
+Fetching cart for buyerId=1
+Existing cart found | cartId=1, buyerId=1
+Placing order for total ₹1300.0
+Placing order | buyerId=1, sellerId=1, totalAmount=1300.0
+Attempting to create order | buyerId=1, sellerId=1, total=1300.0
+Order created successfully | orderId=4, buyerId=1
+Order placed successfully | orderId=4
+Sending notification to buyerId=1 | message='Order placed successfully!'
+Attempting to notify buyer | buyerId=1, type=INFO, message=Order placed successfully!
+Notification inserted successfully | buyerId=1, sellerId=null, type=INFO
+Notification sent successfully to buyerId=1
+Sending notification to sellerId=1 | message='New order received!'
+Attempting to notify seller | sellerId=1, type=INFO, message=New order received!
+Notification inserted successfully | buyerId=null, sellerId=1, type=INFO
+Notification sent successfully to sellerId=1
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+====== REVSHOP APPLICATION ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+--- BUYER DASHBOARD ---
+1. Add to Cart
+2. View Cart & Place Order
+3. Make Payment
+4. Add Review
+5. Logout
+Buyer logged out
+====== REVSHOP APPLICATION ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Attempting seller login | email=sandy@gmail.com
+Seller login successful | sellerId=1
+--- SELLER DASHBOARD ---
+1. Add Product
+2. Logout
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+Enter Phone:
+Buyer registered successfully
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing seller login query | email=sandy@gmail.com
+Seller login successful | sellerId=1
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+Starting product creation for sellerId=1
+Enter Category ID:
+Enter Product Name:
+Enter Description:
+Enter Price:
+Enter MRP:
+Attempting to save product | sellerId=1, categoryId=1, name=Shirts
+Attempting to insert product | sellerId=1, categoryId=1, name=Shirts
+Product inserted successfully | sellerId=1, productName=Shirts
+Product added successfully | sellerId=1, productName=Shirts
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=4
+ID:4 | jeans | Price: Rs.800.0 | MRP: Rs.1000.0
+ID:5 | Tops | Price: Rs.500.0 | MRP: Rs.700.0
+ID:6 | jeans | Price: Rs.400.0 | MRP: Rs.700.0
+ID:7 | Shirts | Price: Rs.1000.0 | MRP: Rs.1999.0
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=4
+ID:4 | jeans | Price: Rs.800.0 | MRP: Rs.1000.0
+ID:5 | Tops | Price: Rs.500.0 | MRP: Rs.700.0
+ID:6 | jeans | Price: Rs.400.0 | MRP: Rs.700.0
+ID:7 | Shirts | Price: Rs.1000.0 | MRP: Rs.1999.0
+Enter Product ID to update:
+Fetching product by productId=4
+Product found | productId=4, name=jeans
+Enter new Name (current: jeans):
+Enter new Description:
+Enter new Price (current: 800.0):
+Enter new MRP (current: 1000.0):
+Updating product | productId=4, sellerId=1
+Product updated successfully | productId=4
+Product updated successfully!
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=4
+ID:4 | jeans | Price: Rs.600.0 | MRP: Rs.799.0
+ID:5 | Tops | Price: Rs.500.0 | MRP: Rs.700.0
+ID:6 | jeans | Price: Rs.400.0 | MRP: Rs.700.0
+ID:7 | Shirts | Price: Rs.1000.0 | MRP: Rs.1999.0
+Enter Product ID to delete:
+Deleting product (soft) | productId=4, sellerId=1
+Product deleted successfully | productId=4
+Product deleted successfully!
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=3
+ID:5 | Tops | Price: Rs.500.0 | MRP: Rs.700.0
+ID:6 | jeans | Price: Rs.400.0 | MRP: Rs.700.0
+ID:7 | Shirts | Price: Rs.1000.0 | MRP: Rs.1999.0
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- LOW STOCK ALERT ---
+Fetching low stock items for sellerId=1
+Low stock items for sellerId=1 | count=0
+No low stock items.
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+Starting product creation for sellerId=1
+Enter Category ID:
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing seller login query | email=sandy@gmail.com
+Seller login successful | sellerId=1
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=3
+ID:5 | Tops | Price: Rs.500.0 | MRP: Rs.700.0
+ID:6 | jeans | Price: Rs.400.0 | MRP: Rs.700.0
+ID:7 | Shirts | Price: Rs.1000.0 | MRP: Rs.1999.0
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+Starting product creation for sellerId=1
+Enter Category ID:
+Enter Product Name:
+Enter Description:
+Enter Price:
+Enter MRP:
+Attempting to save product | sellerId=1, categoryId=2, name=pants
+Attempting to insert product | sellerId=1, categoryId=2, name=pants
+Product inserted successfully | sellerId=1, productName=pants
+Product added successfully | sellerId=1, productName=pants
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=4
+ID:5 | Tops | Price: Rs.500.0 | MRP: Rs.700.0
+ID:6 | jeans | Price: Rs.400.0 | MRP: Rs.700.0
+ID:7 | Shirts | Price: Rs.1000.0 | MRP: Rs.1999.0
+ID:8 | pants | Price: Rs.799.0 | MRP: Rs.999.0
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- LOW STOCK ALERT ---
+Fetching low stock items for sellerId=1
+Low stock items for sellerId=1 | count=0
+No low stock items.
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing seller login query | email=sandy@gmail.com
+Seller login successful | sellerId=1
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+Starting product creation for sellerId=1
+--- AVAILABLE CATEGORIES ---
+Fetching all categories
+Total categories fetched = 2
+ID:1 | Clothing
+ID:2 | Shirts
+Enter Category ID:
+Enter Product Name:
+Enter Description:
+Enter Price:
+Enter MRP:
+Enter Stock Quantity:
+Enter Low Stock Threshold:
+Attempting to save product | sellerId=1, categoryId=2, name=hoodie
+Attempting to insert product | sellerId=1, categoryId=2, name=hoodie
+Product inserted successfully | productId=9, sellerId=1, productName=hoodie
+Adding inventory | productId=9, qty=8, threshold=2
+Inventory added | productId=9
+Product added successfully | productId=9, productName=hoodie, stock=8
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- LOW STOCK ALERT ---
+Fetching low stock items for sellerId=1
+Low stock items for sellerId=1 | count=0
+No low stock items.
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+--- YOUR PRODUCTS ---
+Fetching products by sellerId=1
+Products fetched for sellerId=1 | count=5
+ID:5 | Tops | Category: Shirts | Price: Rs.500.0 | MRP: Rs.700.0 | Stock: 0
+ID:6 | jeans | Category: Clothing | Price: Rs.400.0 | MRP: Rs.700.0 | Stock: 0
+ID:7 | Shirts | Category: Clothing | Price: Rs.1000.0 | MRP: Rs.1999.0 | Stock: 0
+ID:8 | pants | Category: Shirts | Price: Rs.799.0 | MRP: Rs.999.0 | Stock: 0
+ID:9 | hoodie | Category: Shirts | Price: Rs.699.0 | MRP: Rs.999.0 | Stock: 8
+--- SELLER MENU ---
+1. Add Product
+2. View My Products
+3. Update Product
+4. Delete Product
+5. Add/Update Inventory
+6. View Low Stock
+7. View Orders
+8. View Product Reviews
+9. Logout
+Seller logged out.
+====== REVSHOP ======
+1. Buyer Register
+2. Buyer Login
+3. Seller Register
+4. Seller Login
+5. Exit
+Enter Email:
+Enter Password:
+DAO: Executing buyer login query | email=jahnavi@gmail.com
+Buyer login successful
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
+--- ALL PRODUCTS ---
+Fetching all active products
+Total active products fetched = 5
+ID:5 | Tops | Category: Shirts | Price: Rs.500.0 | Stock: 0
+ID:6 | jeans | Category: Clothing | Price: Rs.400.0 | Stock: 0
+ID:7 | Shirts | Category: Clothing | Price: Rs.1000.0 | Stock: 0
+ID:8 | pants | Category: Shirts | Price: Rs.799.0 | Stock: 0
+ID:9 | hoodie | Category: Shirts | Price: Rs.699.0 | Stock: 8
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
+--- CATEGORIES ---
+Fetching all categories
+Total categories fetched = 2
+ID:1 | Clothing
+ID:2 | Shirts
+Enter Category ID:
+Fetching products by categoryId=2
+Products fetched for categoryId=2 | count=3
+--- PRODUCTS IN CATEGORY ---
+ID:5 | Tops | Price: Rs.500.0 | Stock: 0
+ID:8 | pants | Price: Rs.799.0 | Stock: 0
+ID:9 | hoodie | Price: Rs.699.0 | Stock: 8
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
+Available Products:
+Service: Fetching all active products
+Fetching all active products
+Total active products fetched = 5
+5 | Tops | ₹500.0
+6 | jeans | ₹400.0
+7 | Shirts | ₹1000.0
+8 | pants | ₹799.0
+9 | hoodie | ₹699.0
+Enter Product ID:
+Enter Quantity:
+Service: Fetching product by id=9
+Fetching product by productId=9
+Product found | productId=9, name=hoodie
+DAO: getOrCreateCart | buyerId=1
+Product added to cart successfully!
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
+DAO: getOrCreateCart | buyerId=1
+------ YOUR CART ------
+jeans | Qty:1 | ₹800.0
+Tops | Qty:1 | ₹500.0
+hoodie | Qty:6 | ₹4194.0
+DAO: getOrCreateCart | buyerId=1
+Cart Total = ₹5494.0
+DAO: getOrCreateCart | buyerId=1
+Place order for Rs.5494.0? (1=Yes, 0=No):
+Placing order | buyerId=1, sellerId=1, totalAmount=5494.0
+Attempting to create order | buyerId=1, sellerId=1, total=5494.0
+Order created successfully | orderId=5, buyerId=1
+Order placed successfully | orderId=5
+Sending notification to buyerId=1 | message='Order placed successfully!'
+Attempting to notify buyer | buyerId=1, type=INFO, message=Order placed successfully!
+Notification inserted successfully | buyerId=1, sellerId=null, type=INFO
+Notification sent successfully to buyerId=1
+Sending notification to sellerId=1 | message='New order received!'
+Attempting to notify seller | sellerId=1, type=INFO, message=New order received!
+Notification inserted successfully | buyerId=null, sellerId=1, type=INFO
+Notification sent successfully to sellerId=1
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
+Enter Order ID:
+Enter Amount:
+Initiating payment | orderId=5, amount=5494.0
+Generated transaction reference: 1a145d4e-fd1d-4da0-9343-ed9c0525a69c
+Attempting to save payment | orderId=5, amount=5494.0, method=UPI, ref=1a145d4e-fd1d-4da0-9343-ed9c0525a69c
+Payment saved successfully | orderId=5, ref=1a145d4e-fd1d-4da0-9343-ed9c0525a69c
+Payment successful | orderId=5, ref=1a145d4e-fd1d-4da0-9343-ed9c0525a69c
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
+--- YOUR ORDER HISTORY ---
+Fetching orders for buyerId=1
+Orders fetched for buyerId=1 | count=5
+Order #5 | Status: PLACED | Total: Rs.5494.0 | Date: 2026-01-26T23:43:51
+Order #4 | Status: PLACED | Total: Rs.1300.0 | Date: 2026-01-26T18:17:43
+Order #3 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T16:46:29
+Order #2 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T16:45:14
+Order #1 | Status: PLACED | Total: Rs.800.0 | Date: 2026-01-26T15:33:21
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
+Starting review creation for buyerId=1
+Enter Product ID:
+Enter Rating (1-5):
+Enter Comment:
+Attempting to save review | buyerId=1, productId=1, rating=5
+Attempting to add review | buyerId=1, productId=1, rating=5
+Error while adding review | buyerId=1, productId=1, rating=5
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`revshop`.`review`, CONSTRAINT `review_ibfk_2` FOREIGN KEY (`product_id`) REFERENCES `product` (`product_id`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at org.example.dao.ReviewDao.addReview(ReviewDao.java:41)
+	at org.example.controller.ReviewController.addReview(ReviewController.java:47)
+	at org.example.Main.buyerMenu(Main.java:181)
+	at org.example.Main.main(Main.java:53)
+Failed to add review | buyerId=1, productId=1
+--- BUYER MENU ---
+1. View All Products
+2. View Products by Category
+3. View Product Details
+4. Add to Cart
+5. Remove from Cart
+6. View Cart & Place Order
+7. Make Payment
+8. View Order History
+9. Add Review
+10. Add to Favorites
+11. View Favorites
+12. Add Address
+13. Logout
